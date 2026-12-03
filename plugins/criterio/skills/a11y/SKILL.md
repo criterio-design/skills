@@ -1,6 +1,6 @@
 ---
 name: a11y
-description: The whole system: keyboard, focus, contrast and reduced motion. Reads the project's criterio.md first and builds that area with its numbers; use when building or styling a web interface for a project that has one.
+description: "The whole system: keyboard, focus, contrast and reduced motion. Reads the project's criterio.md first and builds that area with its numbers; use when building or styling a web interface for a project that has one."
 metadata:
   source: criterio.design
   area: all

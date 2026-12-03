@@ -1,6 +1,6 @@
 ---
 name: spring-motion
-description: Springy motion that settles instead of easing: a hand-stepped damped spring for interactive shapes, and a spring sampled into a GSAP CustomEase for text reveals. Use when motion should feel bouncy, liquid or physical, for text that rises line by line, word by word or letter by letter, or for a surface that reshapes between states.
+description: "Springy motion that settles instead of easing: a hand-stepped damped spring for interactive shapes, and a spring sampled into a GSAP CustomEase for text reveals. Use when motion should feel bouncy, liquid or physical, for text that rises line by line, word by word or letter by letter, or for a surface that reshapes between states."
 ---
 
 # Spring motion

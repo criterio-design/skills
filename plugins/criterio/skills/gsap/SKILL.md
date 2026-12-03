@@ -1,6 +1,6 @@
 ---
 name: gsap
-description: Smooth micro-animations, with the curves and durations of the Motion area. Reads the project's criterio.md first and builds that area with its numbers; use when building or styling a web interface for a project that has one.
+description: "Smooth micro-animations, with the curves and durations of the Motion area. Reads the project's criterio.md first and builds that area with its numbers; use when building or styling a web interface for a project that has one."
 metadata:
   source: criterio.design
   area: motion

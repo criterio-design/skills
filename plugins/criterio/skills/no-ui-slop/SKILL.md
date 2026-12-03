@@ -1,6 +1,6 @@
 ---
 name: no-ui-slop
-description: The whole system: the habits that make an interface read as generated, as rules with an id. Reads the project's criterio.md first and builds that area with its numbers; use when building or styling a web interface for a project that has one.
+description: "The whole system: the habits that make an interface read as generated, as rules with an id. Reads the project's criterio.md first and builds that area with its numbers; use when building or styling a web interface for a project that has one."
 metadata:
   source: criterio.design
   area: all

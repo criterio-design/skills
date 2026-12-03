@@ -1,6 +1,6 @@
 ---
 name: grid
-description: Layout: grid, container queries, and spacing and radii as tokens. Reads the project's criterio.md first and builds that area with its numbers; use when building or styling a web interface for a project that has one.
+description: "Layout: grid, container queries, and spacing and radii as tokens. Reads the project's criterio.md first and builds that area with its numbers; use when building or styling a web interface for a project that has one."
 metadata:
   source: criterio.design
   area: layout
