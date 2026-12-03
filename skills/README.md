@@ -25,6 +25,7 @@ npx skills add https://github.com/criterio-design/skills --skill <name>
 | [Accessibility](a11y/SKILL.md) | The whole system: keyboard, focus, contrast and reduced motion | `npx skills add https://github.com/criterio-design/skills --skill a11y` |
 | [Tailwind](tailwind/SKILL.md) | The whole system as a Tailwind 4 theme | `npx skills add https://github.com/criterio-design/skills --skill tailwind` |
 | [Bring in a brand](bring-brand/SKILL.md) | Reads a site or a repo and fills the project's brand through the criterio MCP | `npx skills add https://github.com/criterio-design/skills --skill bring-brand` |
+| [Remix](remix/SKILL.md) | Takes one detail from a reference or a Vault piece and turns it into five variants to compare, then builds the chosen one with the project's criterio | `npx skills add https://github.com/criterio-design/skills --skill remix` |
 
 ## From the Vault
 

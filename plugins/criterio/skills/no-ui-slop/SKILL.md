@@ -21,7 +21,7 @@ How to build every screen of the project without the habits that make an interfa
 
 ## The craft
 
-Adapted from the anti-slop rules of design.how's Glaze system, with the project's own never lists above. Where a rule and an area disagree, the area wins.
+Adapted from the anti-slop rules of design.how's Glaze system and the type rules of details.so, with the project's own never lists above. Where a rule and an area disagree, the area wins.
 
 - `ui-earn-the-card` MUST: group with spacing first; a card only around one thing a person acts on, and never a card inside a card. Because every box asks to be read as a separate thing.
 - `ui-no-stat-cards` NEVER: a row of equal cards that each hold one number. Because equal boxes make every number equally loud. Correct: one sentence stating the figures, or a table. Wrong: three labelled tiles.
@@ -29,7 +29,7 @@ Adapted from the anti-slop rules of design.how's Glaze system, with the project'
 - `ui-no-side-rail` NEVER: a coloured bar on one edge of a card, row or message. Because the bar implies a status nobody defined.
 - `ui-no-status-dots` NEVER: a small round dot alone for status, unread counts or series. Because a dot relies on hue only. Correct: a glyph and a word.
 - `ui-no-eyebrow` NEVER: a small label, category or number above a title. Because the heading already names the section.
-- `ui-no-caps` NEVER: capitals or letter-spacing on text, unless the Typography area asks for it. Because capitals are slower to read and louder than the page needs.
+- `ui-no-caps` NEVER: capitals or wide letter-spacing on text, unless the Typography area asks for it. Because capitals are slower to read and louder than the page needs.
 - `ui-no-decoration` NEVER: gradients, blobs, glows, dot or grid backgrounds and backdrop blur, unless an area decides them. Because decoration competes with the one action of the screen.
 - `ui-no-shadow-reflex` NEVER: a shadow to make a card or menu stand out. Because depth is better drawn with spacing, a line or a tone from the palette.
 - `ui-one-primary` MUST: at most one primary action in a card, footer, dialog or row of actions; the rest are quiet. Because two loud buttons side by side split the eye. Correct: `Not now` quiet, `Join` primary.
@@ -39,4 +39,15 @@ Adapted from the anti-slop rules of design.how's Glaze system, with the project'
 - `ui-no-scroll-reveal` NEVER: content that fades or slides in as it scrolls into view, unless the Motion area decides it. Because what stays hidden until scrolled can be missed and costs reading time.
 - `ui-no-stream-effects` NEVER: blinking cursors, shimmer sweeps or per-word fades on streamed answers. Because they slow reading and make the layout jitter.
 - `ui-actions-name-the-object` MUST: a verb and its object on every action, in sentence case. Correct: `Run eval`. Wrong: `OK`, `Submit`.
+- `ui-short-type-scale` MUST: few sizes, four or five for the whole site, used the same way everywhere. Because every extra size is one more level the reader has to sort.
+- `ui-card-title-below-section` MUST: a card's title is smaller than the heading of the section it sits in. Because the card belongs to the section; it is not its equal.
+- `ui-calm-weights` SHOULD: 400 for body text and 400 or 500 for headings, unless the Typography area decides otherwise. Because size and space already make the hierarchy; bold everywhere flattens it.
+- `ui-upright-headings` NEVER: italic headings, unless the Typography area decides them. Because italics are for a word that needs stress, not for a whole title.
+- `ui-step-down-inside` SHOULD: text inside a card or a button 1px smaller than the same kind of text around it. Because the container already sets it apart, and the same size makes it look bigger.
+- `ui-tight-display` MUST: the bigger the type, the tighter its line height and tracking. Large headings at a line height of 1 to 1.1 and a slightly negative tracking; body text at 0 and about 1.5. Because big type set like body text reads loose.
+- `ui-balance-headings` MUST: `text-wrap: balance` on headings and `pretty` on paragraphs. Never a lone word on the last line of a title. Because a widow reads as a mistake.
+- `ui-section-air` MUST: clearly more space between sections than inside them. Because the gap is what tells the reader where one section ends.
+- `ui-two-families` SHOULD: one sans for body text and one family for every heading, two at most. Because each new family is one more voice on the page.
+- `ui-no-badges` NEVER: decorative badges and pills (`New`, `AI-powered`, `Beta`) or a second button that repeats the first. Because they add noise and claims, not information.
+- `ui-real-photos` SHOULD: real, well-shot photographs over generic stock, illustrations, 3D shapes or generated pictures, unless the Imagery area decides otherwise. Because real photographs are the quickest sign that someone made the site.
 - When a need is not covered by this file, an area or these rules: stop and say so. Never invent a token, a colour, a component or a pattern to fill the gap.
